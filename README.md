@@ -36,3 +36,6 @@ A cute 2D pixel art cooking game where you serve customers, cook food, and manag
 2. Open with Unity (version 2021.3 or higher)
 3. Open the main scene
 4. Press Play!
+
+## Game Demonstration Video
+- https://youtu.be/rI0AbsaLV3M
